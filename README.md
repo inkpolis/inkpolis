@@ -1,13 +1,14 @@
-<!-- 🌸 Sakura Dream V2.0 · GitHub Profile 🌸 -->
+
+<!-- 🌸 InkPolis · Sakura Dream 🌸 -->
 
 <div align="center">
 
 <!-- 渐变波浪顶部横幅 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5BA8,50:C38DD4,100:F3A9C9&height=200&section=header&text=Hi%20%F0%9F%91%8B%20I%27m%20YOUR_USERNAME&fontSize=40&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5BA8,50:C38DD4,100:F3A9C9&height=200&section=header&text=Hi%20%F0%9F%91%8B%20I%27m%20InkPolis&fontSize=45&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn"/>
 
 <!-- 动态打字机 -->
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1000&color=C38DD4&center=true&vCenter=true&width=500&lines=Welcome+to+my+little+world!;Code+%26+Anime+%E2%99%A1;AI+%26+Full+Stack+Development;Keep+learning%2C+keep+creating!;Never+stop+dreaming!" alt="Typing SVG"/>
+<a href="https://github.com/InkPolis">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1000&color=C38DD4&center=true&vCenter=true&width=500&lines=Welcome+to+InkPolis%27s+World!;Code+%26+Anime+%E2%99%A1;AI+%26+Full+Stack+Development;Keep+learning%2C+keep+creating!;Never+stop+dreaming!" alt="Typing SVG"/>
 </a>
 
 <h3>🌸 ようこそ、私の世界へ 🌸</h3>
@@ -17,22 +18,22 @@
 <p>A little world of code, anime, AI and creativity.</p>
 
 <!-- 社交徽章 -->
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/InkPolis">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+<a href="https://github.com/InkPolis?tab=repositories">
   <img src="https://img.shields.io/badge/Projects-9274BD?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME?tab=stars">
+<a href="https://github.com/InkPolis?tab=stars">
   <img src="https://img.shields.io/badge/Stars-E5A0C5?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <!-- 访客计数器 -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=9274bd&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=InkPolis&label=PROFILE%20VIEWS&color=9274bd&style=flat-square"/>
 
 </div>
 
@@ -41,7 +42,7 @@
 <!-- GitHub 成就奖杯 -->
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=dracula&no-frame=true&no-bg=true&margin-w=5&column=6"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=InkPolis&theme=dracula&no-frame=true&no-bg=true&margin-w=5&column=6"/>
 
 </div>
 
@@ -52,6 +53,7 @@
 <!-- 右侧编程动图 -->
 <img align="right" width="36%" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"/>
 
+- 🌸 Hi, I'm InkPolis.
 - 🌱 Currently learning new things.
 - 💻 Programming & Open Source.
 - 🤖 Interested in Artificial Intelligence.
@@ -72,15 +74,15 @@
 <div align="center">
 
 <!-- GitHub 数据统计 -->
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=E5A0C5&icon_color=C38DD4&rank_icon=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=InkPolis&show_icons=true&theme=tokyonight&hide_border=true&title_color=E5A0C5&icon_color=C38DD4&rank_icon=github"/>
 
 <!-- 最常使用的编程语言 -->
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=E5A0C5"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=InkPolis&layout=compact&theme=tokyonight&hide_border=true&title_color=E5A0C5"/>
 
 <br/><br/>
 
 <!-- 连续贡献统计 -->
-<img width="78%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&ring=C38DD4&fire=E5A0C5&currStreakLabel=E5A0C5"/>
+<img width="78%" src="https://streak-stats.demolab.com/?user=InkPolis&theme=tokyonight&hide_border=true&ring=C38DD4&fire=E5A0C5&currStreakLabel=E5A0C5"/>
 
 </div>
 
@@ -122,9 +124,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg"/>
-  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InkPolis/InkPolis/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/InkPolis/InkPolis/output/github-snake.svg"/>
+  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/InkPolis/InkPolis/output/github-snake.svg"/>
 </picture>
 
 </div>
@@ -135,7 +137,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=1A1B26&color=E5A0C5&line=C38DD4&point=FFFFFF&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=InkPolis&bg_color=1A1B26&color=E5A0C5&line=C38DD4&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
@@ -171,7 +173,7 @@
 
 <div align="center">
 
-<h3>💌 Thanks for visiting my world!</h3>
+<h3>💌 Thanks for visiting InkPolis's world!</h3>
 
 <p><i>「好きなことを、好きなだけ。」</i></p>
 
