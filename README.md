@@ -1,4 +1,4 @@
-<!-- 🌸 Sakura Dream · GitHub Profile 🌸 -->
+<!-- 🌸 Sakura Dream V2.0 · GitHub Profile 🌸 -->
 
 <div align="center">
 
@@ -20,19 +20,23 @@
 <a href="https://github.com/YOUR_USERNAME">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://github.com/YOUR_USERNAME?tab=repositories">
   <img src="https://img.shields.io/badge/Projects-9274BD?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://github.com/YOUR_USERNAME?tab=stars">
   <img src="https://img.shields.io/badge/Stars-E5A0C5?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
-
----
+<br/><br/>
 
 <!-- 访客计数器 -->
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=9274bd&style=flat-square"/>
+
+</div>
+
+---
 
 <!-- GitHub 成就奖杯 -->
 <div align="center">
@@ -55,7 +59,6 @@
 - 🌐 Full Stack Development.
 - 🎐 Anime, music and technology.
 - 🔭 Exploring interesting projects.
-- 💬 Always happy to exchange ideas.
 - ✨ Turning little ideas into reality.
 - 💜 Code with love, dream without limits.
 - ⚡ Eat, Sleep, Code, Repeat.
@@ -74,7 +77,7 @@
 <!-- 最常使用的编程语言 -->
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=E5A0C5"/>
 
-<br/>
+<br/><br/>
 
 <!-- 连续贡献统计 -->
 <img width="78%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&ring=C38DD4&fire=E5A0C5&currStreakLabel=E5A0C5"/>
@@ -89,112 +92,26 @@
 
 <h3>🌐 Frontend · 前端开发</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue&theme=dark&perline=6"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=nextjs,nuxtjs,tailwind,bootstrap,vite,webpack&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,vue&theme=dark"/>
 
 <h3>⚙️ Backend · 后端开发</h3>
 
-<img src="https://skillicons.dev/icons?i=py,java,nodejs,spring,fastapi,flask&theme=dark&perline=6"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=django,go,cpp,c,rust,express&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=py,java,nodejs&theme=dark"/>
 
 <h3>🤖 Artificial Intelligence · 人工智能</h3>
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark"/>
 
 <br/><br/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
-
-<h3>🧠 LLM & Generative AI · 大语言模型</h3>
 
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-
-<br/>
-
 <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grok-181717?style=for-the-badge"/>
-
-<h3>🦜 AI Frameworks · AI 开发框架</h3>
-
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-327F72?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Ollama-222222?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dify-1677FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LlamaIndex-9274BD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge"/>
-
-<h3>✨ AI Development · AI 应用开发</h3>
-
 <img src="https://img.shields.io/badge/AI%20Agent-9274BD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-C38DD4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-6D5BA8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Function%20Calling-615CED?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Prompt%20Engineering-E5A0C5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Fine--Tuning-94BBE9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multimodal%20AI-B49ADD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-9274BD?style=for-the-badge"/>
-
-<h3>🎨 AI Art · AI 绘画与创作</h3>
-
-<img src="https://img.shields.io/badge/Stable%20Diffusion-C38DD4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ComfyUI-9274BD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Midjourney-181717?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FLUX-6D5BA8?style=for-the-badge"/>
-
-<h3>🗄️ Database · 数据库</h3>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,elasticsearch&theme=dark&perline=6"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-9274BD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
-
-<h3>☁️ Cloud & DevOps · 云服务与运维</h3>
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,aws,gcp&theme=dark&perline=6"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=cloudflare,vercel,netlify,githubactions,jenkins,azure&theme=dark&perline=6"/>
 
 <h3>🔧 Tools · 开发工具</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea&theme=dark&perline=6"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=pycharm,bash,powershell,postman,androidstudio,figma&theme=dark&perline=6"/>
-
-<h3>📱 Mobile Development · 移动端开发</h3>
-
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,flutter,dart,swift&theme=dark&perline=6"/>
-
-<h3>📝 Other Skills · 其他技能</h3>
-
-<img src="https://skillicons.dev/icons?i=md,notion,obsidian,latex,regex,ubuntu&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=git,docker,vscode&theme=dark"/>
 
 </div>
 
@@ -237,8 +154,6 @@
 
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-6D5BA8?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Open%20Source-E5A0C5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Technology-C38DD4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Creativity-94BBE9?style=for-the-badge"/>
 
 </div>
 
