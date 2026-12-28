@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" width="100%" />
 
-<h2>InkPolis · 墨染</h2>
+<h2>InkPolis · </h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=67E8F9&center=true&vCenter=true&width=480&lines=Full-Stack+Developer;Code.+Create.+Explore.;Welcome+to+InkPolis" alt="Typing SVG" />
 
