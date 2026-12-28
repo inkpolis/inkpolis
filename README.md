@@ -56,27 +56,6 @@
 
 <br clear="all"/>
 
----
-
-## 📊 GitHub Stats · 数据统计
-
-<div align="center">
-
-<!-- GitHub 数据统计 -->
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=InkPolis&show_icons=true&theme=tokyonight&hide_border=true&title_color=E5A0C5&icon_color=C38DD4&rank_icon=github"/>
-
-<!-- 最常使用的编程语言 -->
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=InkPolis&layout=compact&theme=tokyonight&hide_border=true&title_color=E5A0C5"/>
-
-<br/><br/>
-
-<!-- 连续贡献统计 -->
-<img width="78%" src="https://streak-stats.demolab.com/?user=InkPolis&theme=tokyonight&hide_border=true&ring=C38DD4&fire=E5A0C5&currStreakLabel=E5A0C5"/>
-
-</div>
-
----
-
 ## 🛠️ Tech Stack · 技术栈
 
 <div align="center">
